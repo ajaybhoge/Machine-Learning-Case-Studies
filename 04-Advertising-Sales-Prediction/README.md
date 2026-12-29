@@ -209,6 +209,6 @@ The second program creates the `outputs/` directory if it does not exist and sav
 
 ## Author
 
-**Suraj Vikas Gardi**
+**Ajay Rajendra Bhoge**
 
-GitHub: [SurajGardi](https://github.com/SurajGardi)
+GitHub: [AjayBhoge](https://github.com/ajaybhoge)
